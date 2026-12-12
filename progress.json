@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:39:25.855Z",
+  "generated_at": "2026-12-12T12:51:08.008Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-12T12:39:24.887Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-12T12:51:07.296Z",
+      "last_pushed_at": "2026-12-12T12:51:07.296Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
