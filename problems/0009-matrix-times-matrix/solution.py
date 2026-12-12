@@ -6,8 +6,8 @@ def matrixmul(a:list[list[int|float]],
     res = [[0 for c in range(len(b[0]))] for r in range(len(a))]
     for r in range(len(a)):
         for c in range(len(b[0])):
-            sum = 0
+            sumi = 0
             for k in range(len(a[0])):
-                sum += a[r][k] * b[k][c]
-            res[r][c] = sum
+                sumi += a[r][k] * b[k][c]
+            res[r][c] = sumi
     return res
